@@ -1,0 +1,1 @@
+Experimental Cyberpunk DJ Set, 120 BPM, Industrial Glitch, DISTORTED NEOCLASSICAL VIOLIN STABS, COLD ECHOING PIANO ARPEGGIOS, Harsh 909 Gabber Kick, Deep Overdriven Acid Drones, Granular Synthesis, Atmospheric Darkcore, Slow Cinematic Evolution, Duet Male grave spoken word / Female robot vocoder.
