@@ -28,6 +28,10 @@ formats, both are preserved:
 Working annotations (syllable counts, metric corrections) are extracted into
 `NOTES-VERSION.md` when they existed.
 
+### Video
+
+[![Keyboards as Shields — video](https://img.youtube.com/vi/hlxStyRPLK8/maxresdefault.jpg)](https://www.youtube.com/watch?v=hlxStyRPLK8)
+
 ### Canonical repository
 
 The canonical mirror is hosted on the KanGouLya infrastructure:
@@ -99,6 +103,10 @@ existait en deux formats, les deux sont conserves :
 
 Les annotations de travail (comptes syllabiques, corrections metriques) sont
 extraites dans `NOTES-VERSION.md` quand elles existaient.
+
+### Video
+
+[![Claviers comme Boucliers — video](https://img.youtube.com/vi/hlxStyRPLK8/maxresdefault.jpg)](https://www.youtube.com/watch?v=hlxStyRPLK8)
 
 ### Depot canonique
 
